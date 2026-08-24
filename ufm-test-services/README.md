@@ -26,7 +26,7 @@ Thanks to [Act](https://github.com/nektos/act), Github actions can be "ran" loca
     - For MacOS: `brew install act`
 2. [Generate](https://docs.github.com/en/enterprise-server@3.6/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token) a Github access token
     - I believe it only needs permission to read from repositories
-3. Copy secrets file: `cp .secrets.example .secrets` and fill it out
+3. Copy secrets file: `cp .secrets.example .secrets` and fill it out. Set unique local values for `GRAFANA_ADMIN_PWD` and `METAMASK_PASSWORD`; the tracked templates intentionally leave both fields empty.
 4. Create `~/.actrc` and copy the following into it:
 ```bash
 -P ubuntu-latest=catthehacker/ubuntu:full-18.04
@@ -50,7 +50,7 @@ Following these steps will use `act` to mock the Github Actions environment usin
 
 Starting from left to right in the above diagram:
 
-1. Copy env file: `cp .env.example .env` and fill it out
+1. Copy env file: `cp .env.example .env` and fill it out. Set unique local values for `GRAFANA_ADMIN_PWD` and `METAMASK_PASSWORD`; do not reuse credentials from another environment.
     - If you want to run local instances of the Pushgateway, Prometheus, and Grafana, you can run:
         ```bash
         docker-compose up pushgateway prometheus grafana

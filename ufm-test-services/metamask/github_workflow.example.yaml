@@ -5,6 +5,9 @@ on:
     # Run every hour
     - cron: '0 * * * *'
 
+permissions:
+  contents: read
+
 jobs:
   ufm_test_service_metamask:
     name: 'UFM Test Service: Metamask'
@@ -27,6 +30,6 @@ jobs:
           METRICS_WRITE_PASSWORD: ${{ secrets.METRICS_WRITE_PASSWORD }}
           METAMASK_SECRET_WORDS_OR_PRIVATEKEY: ${{ secrets.METAMASK_SECRET_WORDS_OR_PRIVATEKEY }}
           METAMASK_NETWORK: ${{ secrets.METAMASK_NETWORK || 'sepolia' }}
-          METAMASK_PASSWORD: ${{ secrets.METAMASK_PASSWORD || 'T3st_P@ssw0rd!' }}
+          METAMASK_PASSWORD: ${{ secrets.METAMASK_PASSWORD }}
           METAMASK_DAPP_URL: ${{ secrets.METAMASK_DAPP_URL || 'http://localhost:9011' }}
           METAMASK_OP_SEPOLIA_RPC_URL: ${{ secrets.METAMASK_OP_SEPOLIA_RPC_URL }}

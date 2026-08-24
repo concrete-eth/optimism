@@ -93,7 +93,7 @@ importers:
         specifier: 18.2.2
         version: 18.2.2(@swc/core@1.4.13)
       nx-cloud:
-        specifier: latest
+        specifier: 18.0.0
         version: 18.0.0
       nyc:
         specifier: ^15.1.0

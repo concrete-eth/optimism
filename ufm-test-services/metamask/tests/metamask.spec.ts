@@ -16,6 +16,7 @@ import {
 const env = z
   .object({
     METAMASK_SECRET_WORDS_OR_PRIVATEKEY: z.string(),
+    METAMASK_PASSWORD: z.string().min(1),
     METAMASK_OP_SEPOLIA_RPC_URL: z.string().url(),
     METAMASK_DAPP_URL: z.string().url(),
   })
